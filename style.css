@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+h1 {
+    font-family: "Exo 2", sans-serif;
+    text-align: center;
+    font-weight: 200;
+    font-size: 60px;
+    color: rgb(1, 0, 78);
+}
+p {
+    font-family: "Alan Sans", sans-serif;
+    text-align: center;
+    font-size: 25px;
+}
+
+a {
+    color: blueviolet;
+    font-size: 20px;
+}
